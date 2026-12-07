@@ -122,9 +122,9 @@ const regExtra = {
       <h4>DLACZEGO STOSUJEMY KARY?</h4>
       <p>System kar ma chronić jakość rozgrywki i pomagać utrzymać spójne środowisko dla całej społeczności.</p>
       <ul>
-        <li>Upomnienie / ostrzeżenie — przy drobnych naruszeniach.</li>
-        <li>Kara czasowa — przy poważniejszych lub powtarzających się naruszeniach.</li>
-        <li>Ban — przy ciężkich naruszeniach regulaminu lub działaniu na szkodę serwera.</li>
+        <li>Warn — przy drobnych naruszeniach.</li>
+        <li>Ban — przy poważniejszych lub powtarzających się naruszeniach.</li>
+        <li>Perm — przy ciężkich naruszeniach regulaminu lub działaniu na szkodę serwera.</li>
       </ul>
       <p>Ostateczna kwalifikacja zależy od okoliczności, historii gracza oraz decyzji administracji zgodnie z pełnym regulaminem.</p>
     `
@@ -133,7 +133,7 @@ const regExtra = {
     title: "ODWOŁANIA I ZGŁOSZENIA",
     html: `
       <h4>ODWOŁANIE OD KARY</h4>
-      <p>Przygotuj numer kary, opis sytuacji oraz materiały, które mogą pomóc administracji odtworzyć przebieg zdarzenia.</p>
+      <p>Przygotuj numer bana, opis sytuacji oraz materiały, które mogą pomóc administracji odtworzyć przebieg zdarzenia.</p>
       <h4>ZGŁOSZENIE GRACZA</h4>
       <p>Opisz sytuację rzeczowo. Podaj czas, miejsce, nicki oraz — jeżeli jest to możliwe — dowody.</p>
       <h4>WAŻNE</h4>
