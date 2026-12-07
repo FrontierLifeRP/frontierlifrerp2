@@ -2,11 +2,6 @@
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 
-
-function playDoor() {
-  door.currentTime = 0;
-  door.play().catch(() => { });
-}
 function openModal(id) {
   const modal = document.getElementById(id);
   modal.classList.add("open");
