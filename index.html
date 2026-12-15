@@ -30,7 +30,6 @@
       <a href="#factions">FRAKCJE</a>
       <a href="#works">PRACE</a>
       <a href="#crime-section">CRIME</a>
-      <a href="#news">AKTUALNOŚCI</a>
     </nav>
     <button class="nav-rules" id="openRules" type="button">REGULAMIN</button>
   </header>
@@ -226,7 +225,7 @@
         </div>
         <div class="chronicle-body">
           <div class="chronicle-stamp">
-            <span>ARCHIVE</span>
+            <span>ARCHIWUM</span>
             <strong id="chronicleStampYear">1905</strong>
           </div>
           <div class="chronicle-copy">
@@ -246,35 +245,35 @@
 
       <div class="lore-grid" id="mapLoreGrid">
         <button class="lore-card" data-city="0"><span
-            class="lore-card-index">01</span><span><strong>ARMADILLO</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">01</span><span><strong>ARMADILLO</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="1"><span
-            class="lore-card-index">02</span><span><strong>BLACKWATER</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">02</span><span><strong>BLACKWATER</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="2"><span
-            class="lore-card-index">03</span><span><strong>COLTER</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">03</span><span><strong>COLTER</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="3"><span
-            class="lore-card-index">04</span><span><strong>STRAWBERRY</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">04</span><span><strong>STRAWBERRY</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="4"><span class="lore-card-index">05</span><span><strong>SAINT
-              DENIS</strong><small>OPEN CITY FILE</small></span><span class="lore-arrow">→</span></button>
+              DENIS</strong><small>OTWÓRZ AKTA MIASTA</small></span><span class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="5"><span
-            class="lore-card-index">06</span><span><strong>VALENTINE</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">06</span><span><strong>VALENTINE</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="6"><span
-            class="lore-card-index">07</span><span><strong>TUMBLEWEED</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">07</span><span><strong>TUMBLEWEED</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="7"><span
-            class="lore-card-index">08</span><span><strong>RHODES</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">08</span><span><strong>RHODES</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="8"><span
-            class="lore-card-index">09</span><span><strong>ANNESBURG</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">09</span><span><strong>ANNESBURG</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="9"><span class="lore-card-index">10</span><span><strong>VAN
-              HORN</strong><small>OPEN CITY FILE</small></span><span class="lore-arrow">→</span></button>
+              HORN</strong><small>OTWÓRZ AKTA MIASTA</small></span><span class="lore-arrow">→</span></button>
         <button class="lore-card" data-city="10"><span
-            class="lore-card-index">11</span><span><strong>INDIANIE</strong><small>OPEN CITY FILE</small></span><span
+            class="lore-card-index">11</span><span><strong>INDIANIE</strong><small>OTWÓRZ AKTA MIASTA</small></span><span
             class="lore-arrow">→</span></button>
       </div>
     </section>
@@ -643,64 +642,6 @@
         </span>
       </div>
     </section>
-
-    <section id="news" class="section newspaper-section">
-      <div class="news-library">
-        <div class="section-heading">
-          <span>06 · FRONTIER PRESS</span>
-          <h2>Aktualności</h2>
-          <p>Przeglądaj wydania prasy z Frontier State. Najpierw wybierz gazetę, a następnie przewracaj jej strony jak
-            prawdziwy egzemplarz.</p>
-        </div>
-
-        <div class="edition-switcher">
-          <button class="edition-arrow" id="editionPrev" aria-label="Poprzednia gazeta">←</button>
-
-          <div class="edition-track" id="editionTrack" aria-live="polite"></div>
-
-          <button class="edition-arrow" id="editionNext" aria-label="Następna gazeta">→</button>
-        </div>
-
-        <div class="edition-dots" id="editionDots" aria-label="Wydania gazet"></div>
-      </div>
-    </section>
-
-
-    <div class="newspaper-reader" id="newspaperReader" aria-hidden="true">
-      <div class="reader-backdrop" data-close-reader></div>
-
-      <div class="reader-window">
-        <button class="reader-close" data-close-reader aria-label="Zamknij">×</button>
-
-        <div class="reader-head">
-          <div>
-            <span>FRONTIER PRESS · ARCHIVE</span>
-            <strong id="readerEditionTitle">THE FRONTIER CHRONICLE</strong>
-            <small id="readerEditionMeta">BLACKWATER · AUGUST 1905</small>
-          </div>
-          <div class="reader-page-count" id="readerPageCount">STRONY 01–02 / 04</div>
-        </div>
-
-        <div class="newspaper-stage">
-          <button class="book-nav book-prev" id="readerPrev" aria-label="Poprzednie strony">‹</button>
-
-          <div class="newspaper-book" id="bookSheet">
-            <div class="paper-page" id="readerPageLeft"></div>
-            <div class="paper-spine"></div>
-            <div class="paper-page" id="readerPageRight"></div>
-          </div>
-
-          <button class="book-nav book-next" id="readerNext" aria-label="Następne strony">›</button>
-        </div>
-
-        <div class="reader-footer">
-          <span>← → · PRZEWRACAJ KARTKI</span>
-          <div class="reader-progress"><i id="readerProgress"></i></div>
-          <button class="reader-close-bottom" data-close-reader>ZAMKNIJ GAZETĘ</button>
-        </div>
-      </div>
-    </div>
-
 
     <section class="section cta-section">
       <div class="cta-card">
