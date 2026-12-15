@@ -1741,7 +1741,7 @@ footer a:hover {
 
 .reg-tool strong {
   display: block;
-  font: 12px var(--display);
+  font: 16px var(--display);
   letter-spacing: .5px;
   color: #e0c38b
 }
@@ -1751,13 +1751,13 @@ footer a:hover {
   margin-top: 8px;
   line-height: 1.55;
   color: #988368;
-  font-size: 9px
+  font-size: 13px
 }
 
 .reg-tool b {
   display: block;
   margin-top: 14px;
-  font: 8px var(--display);
+  font: 13px var(--display);
   color: #b98a50
 }
 
