@@ -626,7 +626,7 @@ setLoreYear(savedLoreYear, false);
       mapLoreGrid.innerHTML = cityLoreArchive.map((city, i) => `
         <button class="lore-card" type="button" data-city="${i}">
           <span class="lore-card-index">${String(i + 1).padStart(2, '0')}</span>
-          <span><strong>${city.name}</strong><small>OPEN CITY FILE</small></span>
+          <span><strong>${city.name}</strong><small>OTWÓRZ AKTA MIASTA</small></span>
           <span class="lore-arrow">→</span>
         </button>`).join("");
 
